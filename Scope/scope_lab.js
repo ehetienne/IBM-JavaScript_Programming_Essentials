@@ -27,6 +27,33 @@ function show() {
 }
 show();
 
-console.log(functionkVar); // Throws ReferenceError
-console.log(functionkLet); // Throws ReferenceError
-console.log(functionkConst); // Throws ReferenceError
+// console.log(functionkVar); // Throws ReferenceError
+// console.log(functionkLet); // Throws ReferenceError
+// console.log(functionkConst); // Throws ReferenceError
+
+{
+    var newVar = "Initial var";
+    let newLet = "Initial let";
+    const newConst = "Initial const";
+
+    newVar = "New var";
+    console.log(newVar);
+
+    newLet = "New let";
+    console.log(newLet);
+
+    // newConst = "New const";
+    // console.log(newConst); // Throws ReferenceError
+}
+
+console.log(newVar);
+newVar = "Out var";
+console.log(newVar);
+
+// console.log(newLet); // Throws error because variable does not exist in scope
+let newLet = "Out let";
+console.log(newLet);
+
+// console.log(newConst);// Throws error because variable does not exist in scope
+const newConst = "Out let";
+console.log(newConst); // Throws ReferenceError

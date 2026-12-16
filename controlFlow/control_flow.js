@@ -1,3 +1,5 @@
+// Defining variables and if else statement
+
 let userRole = "admin";
 let accessLevel;
 
@@ -10,6 +12,8 @@ if (userRole === "admin") {
 }
 
 console.log("Access level: ", accessLevel);
+
+// Defining variables and nested if ... else statements
 
 let isLoggedIn = true;
 let userMessage;
@@ -25,6 +29,8 @@ if (isLoggedIn) {
 }
 
 console.log("User message: ", userMessage);
+
+// Defining variables and switch statement
 
 let userType = "subscriber";
 let userCategory;
@@ -44,3 +50,10 @@ switch (userType) {
 }
 
 console.log("User category:", userCategory);
+
+// Use ternary operator
+
+let isAuthenticated = true;
+let authenticationStatus = isAuthenticated ? "Authenticated" : "Not Authenticated";
+
+console.log("Authentication status: ", authenticationStatus);
