@@ -57,3 +57,25 @@ let isAuthenticated = true;
 let authenticationStatus = isAuthenticated ? "Authenticated" : "Not Authenticated";
 
 console.log("Authentication status: ", authenticationStatus);
+
+console.log("++++++++++++++++++++");
+
+// Final practice
+
+let isEmployee = false;
+let isEnrolled = true;
+let isSubscriber = false;
+
+if (isEmployee) {
+    console.log("Has access to Dietary Services");
+    if (isEnrolled) {
+        console.log("1 on 1 interactions");
+    } else {
+        console.log("no interaction");
+    }
+} else if (isSubscriber) {
+    console.log("Has partial access to Dietary Services");
+} else {
+    console.log("Has NOT access to Dietary Services");
+}
+
