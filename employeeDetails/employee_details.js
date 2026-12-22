@@ -45,5 +45,5 @@ function findEmployeeBySpecialization(specialization) {
         document.getElementById('employeesDetails').innerHTML = `<p>${foundEmployee.id}: ${foundEmployee.name} - ${foundEmployee.department} - ${foundEmployee.salary}</p > `;
     } else {
         document.getElementById('employeesDetails').innerHTML = 'No employee has been found with this specialization';
-    }
+    })
 }
