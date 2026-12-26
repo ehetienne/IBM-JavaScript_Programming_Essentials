@@ -26,6 +26,7 @@ function displayTasks() {
     });
 }
 
+
 function toggleTask(index) {
     tasks[index].completed = !tasks[index].completed;
     displayTasks();
